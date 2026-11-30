@@ -1,5 +1,5 @@
 // Café Montesanto — Operaciones: service worker mínimo (red primero, caché como respaldo)
-const CACHE = "montesanto-ops-v1";
+const CACHE = "montesanto-ops-v2";
 const SHELL = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"];
 
 self.addEventListener("install", function(e){
